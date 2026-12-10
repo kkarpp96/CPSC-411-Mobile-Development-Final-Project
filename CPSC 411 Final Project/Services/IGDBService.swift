@@ -3,10 +3,6 @@ import Foundation
 class IGDBService {
     static let shared = IGDBService()
     
-    // TODO: REMOVE REMOVE REMOVE
-//    private let clientID = "rg2fo78ufrx02cqo9x9flnsii2ydm0"
-//    private let accessToken = "484kq4w0ydc1rgsx6y9rnhtffmx1qq"
-    
     private var clientID: String {
         Bundle.main.object(forInfoDictionaryKey: "IGDB_CLIENT_ID") as? String ?? ""
     }
