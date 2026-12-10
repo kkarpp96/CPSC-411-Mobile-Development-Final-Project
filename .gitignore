@@ -1,0 +1,13 @@
+# Secret API Keys
+Config.xcconfig
+
+# macOS metadata
+.DS_Store
+
+# Xcode user data & build artifacts
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+xcuserdata/
+DerivedData/
+build/
