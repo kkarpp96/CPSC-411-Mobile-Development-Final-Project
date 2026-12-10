@@ -12,7 +12,8 @@
   },
   "files": [
     { "path": "CPSC-411-Final-Project-Info.plist" },
-    { "path": "Config.xcconfig", "target-membership": [ "CPSC 411 Final Project/resources" ] },
+    { "path": "README.md", "target-membership": [ "CPSC 411 Final Project/resources" ] },
+    { "path": "Config.xcconfig" },
     { "kind": "folder", "path": "CPSC 411 Final Project", "target-membership": [ "CPSC 411 Final Project" ] },
     {
       "kind": "group",
@@ -146,6 +147,6 @@
     "WATCHOS_DEPLOYMENT_TARGET": "27.2",
     "XROS_DEPLOYMENT_TARGET": "27.2",
   },
-  "last-upgrade": "27.0",
+  "last-upgrade": "27.2",
   "last-swift-update": "27.0",
 }
