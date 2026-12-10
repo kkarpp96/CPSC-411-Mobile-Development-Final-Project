@@ -19,11 +19,8 @@ struct GameCardView: View {
                 .padding()
                 Button(isFavorite ? "Remove from Favorites" : "Add to Favorites", systemImage: isFavorite ? "heart.fill" : "heart") {
                     favoritesStore.toggleFavorite(game.id)
-                    print(favoritesStore.gameIds)
                 }
                 .contentTransition(.symbolEffect(.replace))
-//                .frame(maxWidth: .infinity, alignment: .trailing)
-//                .labelStyle(.iconOnly)
                 Text(game.name)
                     .font(.title)
                     .padding()

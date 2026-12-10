@@ -22,16 +22,13 @@ struct BrowseView: View {
                 .task {
                     guard !hasLoaded else { return }
                     hasLoaded = true
-//                    await viewModel.fetchGames(body: "sort order desc;")
                     await viewModel.fetchTrendingGames()
                     if let trendingGames = viewModel.trendingGames {
                         games = trendingGames
                     }
                     var gameIds: [Int] = []
-                    print("gameidsdafdasfojdsgj")
                     for game in viewModel.games {
                         gameIds.append(game.id)
-//                        print(game.id)
                     }
                     games.shuffle()
                     // Filter trending games list by genre

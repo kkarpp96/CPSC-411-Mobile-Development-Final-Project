@@ -24,7 +24,6 @@ class FavoritesStore {
             favoriteIds.insert(id)
         }
         gameIds = Array(favoriteIds)
-        print(gameIds)
         UserDefaults.standard.set(Array(favoriteIds), forKey: key)
     }
     

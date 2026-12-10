@@ -19,23 +19,6 @@ struct SearchView: View {
                     } else {
                         await viewModel.fetchGames(body: "sort rating desc;")
                     }
-                    // TODO: debug code
-                    if let firstItem = viewModel.games.first {
-                        print(viewModel.games.count)
-                        print(firstItem.name)
-                        if let cover = firstItem.cover {
-                            print(cover)
-                            if let screenshots = firstItem.screenshots {
-                                if let screenshot = screenshots.first {
-                                    print(screenshot)
-                                }
-                            }
-                        } else {
-                            print("Darn")
-                        }
-                    } else {
-                        print("Games List Empty")
-                    }
                 }
             }
             List {
@@ -65,18 +48,8 @@ struct SearchView: View {
             .sheet(item: $selectedGame) { game in
                 GameCardView(game: game, favoritesStore: favoritesStore)
             }
-//            .sheet(isPresented: $isShowingCard) {
-//                if let gameCardGame = selectedGame {
-//                    GameCardView(game: gameCardGame)
-//                }
-//            }
             Spacer()
         }
-//        if let gameCardGame = selectedGame {
-//            .sheet(isPresented: $isShowingCard) {
-//                GameCardView(game: gameCardGame)
-//            }
-//        }
     }
 }
 
